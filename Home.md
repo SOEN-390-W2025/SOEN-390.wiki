@@ -16,9 +16,11 @@ The project follows a Model-View-ViewModel (MVVM) architecture pattern.
 **/lib/core/ (Frontend)**
 * /ui - contains widgets, themes and styling **[View]**
 * /utils - contains any type of utility classes for date formatting or data validation will be stored here **[ViewModel]**
+
 **/lib/data/ (Backend)**
 * /repositories - contains classes that manage data access. **[Model]**
 * /services - classes for accessing external services such as Google Maps API **[Model]**
+
 **/lib/routes (Frontend)**
 * this folder will contain necessary classes to implement the navigation logic between pages **[View]**
 
