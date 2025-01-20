@@ -30,4 +30,4 @@ The project follows a Model-View-ViewModel (MVVM) architecture pattern.
 * different platforms require different components to function properly
 * the association of roles to these folders will vary depending on our project needs
 
-![task-division-diagram](https://media.discordapp.net/attachments/1328540007631290379/1330998047802654780/image.png?ex=67900407&is=678eb287&hm=7bd44d057f371950f97cd5a2624029e435cfcddc316d799950b549e20c474c9a&=&format=webp&quality=lossless)
+![task-division-diagram](https://media.discordapp.net/attachments/1328540007631290379/1331012563063935066/task-division-diagram.png?ex=6790118c&is=678ec00c&hm=b59eb966a52bb3c98e14c2b46e2475711494db3da30fe70486c000ecb3288021&=&format=webp&quality=lossless)
