@@ -16,6 +16,7 @@ The project follows a Model-View-ViewModel (MVVM) architecture pattern.
 **/lib/data/ (Backend)**
 * /repositories - contains classes that manage data access. **[Model]**
 * /services - classes for accessing external services such as Google Maps API **[Model]**
+* /domain-models - classes used to store information like points of interest (classrooms, bathrooms, water fountain, vending machines, etc.) **[ViewModel]**
 
 **/lib/routes (Frontend)**
 * this folder will contain necessary classes to implement the navigation logic between pages **[View]**
@@ -30,4 +31,4 @@ The project follows a Model-View-ViewModel (MVVM) architecture pattern.
 * different platforms require different components to function properly
 * the association of roles to these folders will vary depending on our project needs
 
-![task-division-diagram](https://media.discordapp.net/attachments/1328540007631290379/1331012563063935066/task-division-diagram.png?ex=6790118c&is=678ec00c&hm=b59eb966a52bb3c98e14c2b46e2475711494db3da30fe70486c000ecb3288021&=&format=webp&quality=lossless)
+![task-division-diagram](https://media.discordapp.net/attachments/1328540007631290379/1331015586490355722/task-division-diagram.png?ex=6790145c&is=678ec2dc&hm=e798ed207094e518d230118913b537c0c255c840139a420e8d3587574b7025c6&=&format=webp&quality=lossless)
