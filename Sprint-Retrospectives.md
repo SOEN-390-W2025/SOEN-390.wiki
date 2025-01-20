@@ -1,6 +1,6 @@
 Welcome to the SOEN-390 Retrospective!
 
-# 2025-01-19 - Jan 19th - Sprint 1 - exported at 2025-01-19
+# 2025-01-19 - Jan 19th - Sprint 1
 
 
 ## What went well?
