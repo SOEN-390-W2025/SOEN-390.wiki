@@ -29,6 +29,7 @@ The project follows a Model-View-ViewModel (MVVM) architecture pattern.
 * /maps - contains images used to display the indoor layout of buildings
 
 **Platform Specific Folders (Roles:TBD)**
+* the android, ios, linux, macos, web, and windows folders
 * these folders contain any classes needed for developing platform specific features
 * different platforms require different components to function properly
 * the association of roles to these folders will vary depending on our project needs
