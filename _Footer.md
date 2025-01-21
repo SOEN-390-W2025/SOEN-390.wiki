@@ -1,0 +1,1 @@
+ https://medium.com/@hamzavedatcengiz/environment-variables-in-flutter-using-on-android-and-ios-native-side-3-55ec9d58b985
