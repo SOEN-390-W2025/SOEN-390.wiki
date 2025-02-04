@@ -7,6 +7,12 @@ Links to [AT-1.1](https://github.com/SOEN-390-W2025/SOEN-390/issues/29)
 
 ![US-1-1](https://github.com/user-attachments/assets/d152c493-df7f-4d15-b43a-7b172b4238fc)
 
+### US-1.2
+Links to [AT-1.2](https://github.com/SOEN-390-W2025/SOEN-390/issues/31)
+
+![US-1-2](https://github.com/user-attachments/assets/908a74db-2a90-442a-9ab1-d778b6edf945)
+
+
 ### US-1.5
 Links to [AT-1.5](https://github.com/SOEN-390-W2025/SOEN-390/issues/38)
 
