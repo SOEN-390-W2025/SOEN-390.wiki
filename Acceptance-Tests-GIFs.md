@@ -1,0 +1,8 @@
+Below are GIFs illustrating the Acceptance Criteria for each User Story. These will be generated from screen recordings from our devices to show the functionality of our app. This wiki will be updated as User Stories get introduced in each sprint.
+
+## EPIC 1
+### US-1.5
+Links to [AT-1.5](https://github.com/SOEN-390-W2025/SOEN-390/issues/38)
+
+![US-1-5](https://github.com/user-attachments/assets/e00db68a-de51-4e35-a7c2-89332bf0a331)
+
