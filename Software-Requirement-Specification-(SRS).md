@@ -71,19 +71,19 @@ The user community includes students, faculty, and visitors who require seamless
 * Real-Time Status: No support for live updates on availability or downtime of transport and connections.
 * Integration: Restricted to existing campus infrastructure and API limitations.
 
-Kindly refer to the Sprint 1 Documentation for a detailed examination on design constraints within this software system.
+Kindly refer to the Bidding Document and Sprint 1 Documentation for a detailed examination on design constraints within this software system.
 
 ## Non-Functional Attributes
 
-* Accessibility: Compliance with accessibility standards (e.g., wheelchair-accessible routes).
-* Portability: Compatibility across Android and iOS platforms.
+* Accessibility: Compliance with accessibility standards (e.g. WAI-ARIA design pattern, wheelchair-accessible routes).
+* Portability: Compatibility across Android ([version 5.0 and up](https://developers.google.com/maps/flutter-package/config#android),) and iOS ([version 14 and up](https://developers.google.com/maps/flutter-package/config#ios),) platforms.
 * Reliability: Minimum 99.9% up-time for navigation services.
 * Scalability: Adaptability for multiple campuses and user types.
 
 
 ## Preliminary Schedule and Budget
 
-* **Schedule**: Estimated completion in 4 months, divided into sprints for feature development and testing. Kindly refer to the project's bidding document and Sprint 1 documentation for exact details.
+* **Schedule**: Estimated completion in 4 months, divided into sprints for feature development and testing. Kindly refer to the project's bidding document and each Release documentation for exact details.
 * **Budget**: N/A. Due to the nature of this non-commercial university project, this has been omitted.
 
 
