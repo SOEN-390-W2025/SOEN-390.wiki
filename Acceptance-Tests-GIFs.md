@@ -2,24 +2,22 @@ Below are GIFs illustrating the Acceptance Criteria for each User Story. These w
 
 ## EPIC 1
 
-### US-1.1
-Links to [AT-1.1](https://github.com/SOEN-390-W2025/SOEN-390/issues/29)
-
-![US-1-1](https://github.com/user-attachments/assets/d152c493-df7f-4d15-b43a-7b172b4238fc)
-
 ### US-1.2
 Links to [AT-1.2](https://github.com/SOEN-390-W2025/SOEN-390/issues/31)
 
-![US-1-2](https://github.com/user-attachments/assets/908a74db-2a90-442a-9ab1-d778b6edf945)
-
+![1_2_View_Loyola_Map](https://github.com/user-attachments/assets/5eb8a4ee-a64a-44c9-b108-63324d3abb44)
 
 ### US-1.5
 Links to [AT-1.5](https://github.com/SOEN-390-W2025/SOEN-390/issues/38)
 
-![US-1-5](https://github.com/user-attachments/assets/e00db68a-de51-4e35-a7c2-89332bf0a331)
+![1_5_Indoor_Directions_Option](https://github.com/user-attachments/assets/20de00a6-a066-49c2-8d4b-8128ab148cde)
 
+### US-1.7
+Links to [AT-1.7](https://github.com/SOEN-390-W2025/SOEN-390/issues/41)
+
+![1_7_Directions_To_Points_Of_Interest_Option](https://github.com/user-attachments/assets/977c62d2-2a12-4aee-9b33-c6d62bdd66bc)
 
 ### US-1.9
 Links to [AT-1.9](https://github.com/SOEN-390-W2025/SOEN-390/issues/46)
 
-![US-1-9](https://github.com/user-attachments/assets/296aebad-0f47-4330-8525-ceb194ae7672)
+![1_9_Settings_Page](https://github.com/user-attachments/assets/8d8aa2e0-9ddf-43b7-bb35-b5699f7a6433)
