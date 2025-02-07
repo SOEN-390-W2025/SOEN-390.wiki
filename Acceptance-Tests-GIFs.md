@@ -7,6 +7,16 @@ Links to [AT-1.2](https://github.com/SOEN-390-W2025/SOEN-390/issues/31)
 
 ![1_2_View_Loyola_Map](https://github.com/user-attachments/assets/5eb8a4ee-a64a-44c9-b108-63324d3abb44)
 
+### US-1.3
+Links to [AT-1.3](https://github.com/SOEN-390-W2025/SOEN-390/issues/34)
+
+![1_3_Outdoor_Directions_Option](https://github.com/user-attachments/assets/01abd8b4-ddf7-4030-a215-668eb93609f6)
+
+### US-1.4
+Links to [AT-1.4](https://github.com/SOEN-390-W2025/SOEN-390/issues/36)
+
+![1_4_Indoor_Directions_Option](https://github.com/user-attachments/assets/934061da-2627-4f28-b2e9-ce58ad42d2d9)
+
 ### US-1.5
 Links to [AT-1.5](https://github.com/SOEN-390-W2025/SOEN-390/issues/38)
 
