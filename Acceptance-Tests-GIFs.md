@@ -23,7 +23,7 @@ Links to [AT-1.5](https://github.com/SOEN-390-W2025/SOEN-390/issues/38)
 ![1_5_Indoor_Directions_Option](https://github.com/user-attachments/assets/20de00a6-a066-49c2-8d4b-8128ab148cde)
 
 ### US-1.7
-Links to [AT-1.7](https://github.com/SOEN-390-W2025/SOEN-390/issues/41)
+Links to [AT-1.7](https://github.com/SOEN-390-W2025/SOEN-390/issues/42)
 
 ![1_7_Directions_To_Points_Of_Interest_Option](https://github.com/user-attachments/assets/977c62d2-2a12-4aee-9b33-c6d62bdd66bc)
 
