@@ -15,17 +15,22 @@ Links to [AT-1.3](https://github.com/SOEN-390-W2025/SOEN-390/issues/34)
 ### US-1.4
 Links to [AT-1.4](https://github.com/SOEN-390-W2025/SOEN-390/issues/36)
 
-![1_4_Indoor_Directions_Option](https://github.com/user-attachments/assets/934061da-2627-4f28-b2e9-ce58ad42d2d9)
+![1_4_Upcoming_Class_Directions_Option](https://github.com/user-attachments/assets/916873bd-5169-4bea-bbf8-836a39cfdfb4)
 
 ### US-1.5
 Links to [AT-1.5](https://github.com/SOEN-390-W2025/SOEN-390/issues/38)
 
 ![1_5_Indoor_Directions_Option](https://github.com/user-attachments/assets/20de00a6-a066-49c2-8d4b-8128ab148cde)
 
-### US-1.7
-Links to [AT-1.7](https://github.com/SOEN-390-W2025/SOEN-390/issues/42)
+### US-1.6
+Links to [AT-1.6](https://github.com/SOEN-390-W2025/SOEN-390/issues/40)
 
-![1_7_Directions_To_Points_Of_Interest_Option](https://github.com/user-attachments/assets/977c62d2-2a12-4aee-9b33-c6d62bdd66bc)
+![1_6_Directions_To_Points_Of_Interest_Option](https://github.com/user-attachments/assets/977c62d2-2a12-4aee-9b33-c6d62bdd66bc)
+
+### US-1.7
+Links to [AT-1.7](https://github.com/SOEN-390-W2025/SOEN-390/issues/41)
+
+![1_7_Accessibility_Settings](https://github.com/user-attachments/assets/277c161e-d9b2-4345-b3bd-1dedd6e8a378)
 
 ### US-1.9
 Links to [AT-1.9](https://github.com/SOEN-390-W2025/SOEN-390/issues/46)
