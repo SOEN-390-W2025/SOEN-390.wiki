@@ -38,7 +38,7 @@ Link to [AT-1.6](https://github.com/SOEN-390-W2025/SOEN-390/issues/40)
 
 
 ### US-1.7
-Link to [AT-1.7](https://github.com/SOEN-390-W2025/SOEN-390/issues/41)
+Link to [AT-1.7](https://github.com/SOEN-390-W2025/SOEN-390/issues/42)
 
 ![1_7_Accessibility_Settings](https://github.com/user-attachments/assets/02d2c9f7-95da-4a4f-817a-26a04ee500d8)
 
