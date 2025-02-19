@@ -16,7 +16,6 @@ Navigating a large and complex university campus using a smartphone can be a cha
 To address these issues, this project aims to design and develop a mobile application, the Concordia Campus Guide, that provides an all-in-one solution for seamless campus exploration, directions, and planning. An additional Smart Planner may be added to give end users the option to minimize walking time between their tasks.
 
 
-
 ## General Description
 
 The software system aims to:
@@ -85,6 +84,63 @@ Kindly refer to the Bidding Document and Sprint 1 Documentation for a detailed e
 
 * **Schedule**: Estimated completion in 4 months, divided into sprints for feature development and testing. Kindly refer to the project's bidding document and each Release documentation for exact details.
 * **Budget**: N/A. Due to the nature of this non-commercial university project, this has been omitted.
+
+
+# SRS Updates for Request for Modifications
+
+This section outlines the modifications requested by the product owner as of February 8, 2025, and how they are integrated into the existing SRS document.
+
+## 1. Building Information Drawer
+
+**Description:**
+- Replace traditional pop-ups with a side drawer for displaying building information.
+- The drawer must be non-blocking, allowing users to interact with the map while it is open.
+
+**Acceptance Criteria:**
+- When a user selects a building, a drawer slides out from the side displaying detailed building information.
+- The drawer remains open and interactive alongside the map, without obstructing map interactions.
+
+## 2. Configurable Facility Options
+
+**Description:**
+- Facility options shall be dynamically configurable, not hardcoded throughout the app.
+- This dynamic configuration is required only on the Facility Options page, even though the component is available app-wide.
+
+**Acceptance Criteria:**
+- Facility options can be modified via an external configuration file or admin interface without requiring code changes.
+- The Facility Options page reflects changes in configuration in real time.
+
+## 3. Dynamic Home Page
+
+**Description:**
+- The home page should display the appropriate campus map based on the user's detected location:
+  - If the user is at SGW (Sir George Williams), display the SGW map.
+  - If the user is at Loyola, display the Loyola map.
+  - If the user is at neither location, or if location permissions are unavailable, display the default home page with selection buttons.
+
+**Technical Note:**
+- Implement a radius-based proximity detection mechanism to determine if the user is within the boundaries of SGW or Loyola.
+
+**Acceptance Criteria:**
+- The system accurately detects the user’s location and displays the appropriate campus map.
+- Users outside the defined radii or without granted location permissions see the default home page.
+
+## 4. Integration and Traceability
+
+**Design Constraints:**
+- Update design constraints to include any new technical considerations, such as GPS accuracy and proximity detection limitations.
+
+**Non-Functional Attributes:**
+- Consider performance implications, such as the response time for loading the drawer, configuration updates, or location detection accuracy.
+
+**Testing & Acceptance:**
+- Add corresponding test cases to verify each new feature:
+  - Drawer functionality and map interactivity.
+  - Dynamic configuration of facility options.
+  - Correct map display based on location detection.
+
+**Stakeholder Approval:**
+- The updated SRS was reviewed and approved by the product owner (PO) and the development team on February 8, 2025. The requested modifications will be presented on February 22, 2025 in a meeting between the PO and development team.
 
 
 ## Appendices
