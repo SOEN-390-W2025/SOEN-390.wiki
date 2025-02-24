@@ -54,3 +54,40 @@ Link to [AT-1.9](https://github.com/SOEN-390-W2025/SOEN-390/issues/46)
 
 ![1_9_User_Settings](https://github.com/user-attachments/assets/5a5f0abb-49d0-49dc-99e3-83e4907df165)
 
+## EPIC 2
+### US-2.1
+Link to [AT-2.1](https://github.com/SOEN-390-W2025/SOEN-390/issues/84)
+
+![EDITED_2_1_VIew_SGW_Buildings](https://github.com/user-attachments/assets/3e43ba72-5be6-41c8-973a-7261545e00eb)
+
+
+### US-2.2
+Link to [AT-2.2](https://github.com/SOEN-390-W2025/SOEN-390/issues/86)
+
+![EDITED_2_2_View_LOY_Buildings](https://github.com/user-attachments/assets/709f901e-e871-4442-b377-cfec0b8c4fa7)
+
+
+### US-2.3
+Link to [AT-2.3](https://github.com/SOEN-390-W2025/SOEN-390/issues/88)
+
+![EDITED_2_3_View_Building_Details](https://github.com/user-attachments/assets/90ebde75-e570-4334-b150-9969b7b0fe82)
+
+### US-2.4
+Link to [AT-2.4](https://github.com/SOEN-390-W2025/SOEN-390/issues/90)
+
+![EDITED_2_4_Get_Current_Location](https://github.com/user-attachments/assets/1916eca5-8f86-4503-b22f-aa1cd1fed5cf)
+
+### US-2.5
+Link to [AT-2.5](https://github.com/SOEN-390-W2025/SOEN-390/issues/92)
+
+![EDITED_2_5_Get_Current_Building_Information](https://github.com/user-attachments/assets/675e7b9f-64e0-4529-9106-a09f4385f8e1)
+
+### US-2.6
+Link to [AT-2.6](https://github.com/SOEN-390-W2025/SOEN-390/issues/94)
+
+![EDITED_2_6_Switch_Campuses](https://github.com/user-attachments/assets/2181dd4a-a0eb-48d1-a75f-0e7eb51d5908)
+
+### US-2.7
+Link to [AT-2.7](https://github.com/SOEN-390-W2025/SOEN-390/issues/96)
+
+![2_7]()
