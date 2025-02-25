@@ -90,25 +90,30 @@ Link to [AT-2.6](https://github.com/SOEN-390-W2025/SOEN-390/issues/94)
 ### US-2.7
 Link to [AT-2.7](https://github.com/SOEN-390-W2025/SOEN-390/issues/96)
 
-![2_7]()
+![EDITED_2_7_Select_Building_Destination](https://github.com/user-attachments/assets/4667a73c-67de-43f7-8262-70cb3726facd)
+
 
 ## EPIC 3
 ### US-3.1
 Link to [AT-3.1](https://github.com/SOEN-390-W2025/SOEN-390/issues/98)
 
-![EDITED_3_1_Show_Directions_Same_Campus]()
+![EDITED_3_1_Distance_Between_Buildings_Same_Campus](https://github.com/user-attachments/assets/35102bf0-e83f-4df1-82c0-112b1ce7bbe1)
+
 
 ### US-3.2
 Link to [AT-3.2](https://github.com/SOEN-390-W2025/SOEN-390/issues/100)
 
-![EDITED_3_2_Show_Directions_Current_Location]()
+![EDITED_3_2_Distance_Current_Location_Building](https://github.com/user-attachments/assets/92232070-23e4-4480-a3c2-dd743e9e1f3c)
+
 
 ### US-3.3
 Link to [AT-3.3](https://github.com/SOEN-390-W2025/SOEN-390/issues/102)
 
-![EDITED_3_3_Show_Directions_Transportation_Methods]()
+![EDITED_3_3_Different_Transporation_Methods](https://github.com/user-attachments/assets/41ba6d6b-1749-4b25-ba88-2f731ea8b8b0)
+
 
 ### US-3.4
 Link to [AT-3.4](https://github.com/SOEN-390-W2025/SOEN-390/issues/104)
 
-![EDITED_3_4_Show_Directions_Between_Campuses]()
+![EDITED_3_4_Directions_Between_Campuses](https://github.com/user-attachments/assets/2c143dae-9c02-4782-a69d-b151e785eb69)
+
