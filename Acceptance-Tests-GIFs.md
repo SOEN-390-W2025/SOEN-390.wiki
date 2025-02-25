@@ -91,3 +91,24 @@ Link to [AT-2.6](https://github.com/SOEN-390-W2025/SOEN-390/issues/94)
 Link to [AT-2.7](https://github.com/SOEN-390-W2025/SOEN-390/issues/96)
 
 ![2_7]()
+
+## EPIC 3
+### US-3.1
+Link to [AT-3.1](https://github.com/SOEN-390-W2025/SOEN-390/issues/98)
+
+![EDITED_3_1_Show_Directions_Same_Campus]()
+
+### US-3.2
+Link to [AT-3.2](https://github.com/SOEN-390-W2025/SOEN-390/issues/100)
+
+![EDITED_3_2_Show_Directions_Current_Location]()
+
+### US-3.3
+Link to [AT-3.3](https://github.com/SOEN-390-W2025/SOEN-390/issues/102)
+
+![EDITED_3_3_Show_Directions_Transportation_Methods]()
+
+### US-3.4
+Link to [AT-3.4](https://github.com/SOEN-390-W2025/SOEN-390/issues/104)
+
+![EDITED_3_4_Show_Directions_Between_Campuses]()
