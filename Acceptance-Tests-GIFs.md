@@ -117,3 +117,39 @@ Link to [AT-3.4](https://github.com/SOEN-390-W2025/SOEN-390/issues/104)
 
 ![EDITED_3_4_Directions_Between_Campuses](https://github.com/user-attachments/assets/2c143dae-9c02-4782-a69d-b151e785eb69)
 
+## EPIC 5
+### US-5.1
+Link to [AT-5.1](https://github.com/SOEN-390-W2025/SOEN-390/issues/114)
+
+<img src="https://i.imgur.com/psJ9enl.gif"/>
+
+### US-5.2
+Link to [AT-5.2](https://github.com/SOEN-390-W2025/SOEN-390/issues/116)
+
+<img src="https://i.imgur.com/X5m87jK.gif"/>
+
+### US-5.3
+Link to [AT-5.3](https://github.com/SOEN-390-W2025/SOEN-390/issues/118)
+
+<img src="https://i.imgur.com/23c7e6K.gif"/>
+
+### US-5.4
+Link to [AT-5.4](https://github.com/SOEN-390-W2025/SOEN-390/issues/114)
+
+![EDITED_5_4_Screenshot_Description]()
+
+### US-5.5
+Link to [AT-5.5](https://github.com/SOEN-390-W2025/SOEN-390/issues/122)
+
+<img src="https://i.imgur.com/7N1LKbq.gif"/>
+
+### US-5.6
+Link to [AT-5.6](https://github.com/SOEN-390-W2025/SOEN-390/issues/124)
+
+<img src="https://i.imgur.com/Dpg2N1u.gif"/>
+
+### US-5.7
+Link to [AT-5.7](https://github.com/SOEN-390-W2025/SOEN-390/issues/126)
+
+<img src="https://i.imgur.com/jPZQoJ7.gif"/>
+
