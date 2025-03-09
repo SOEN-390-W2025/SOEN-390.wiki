@@ -136,7 +136,7 @@ Link to [AT-5.3](https://github.com/SOEN-390-W2025/SOEN-390/issues/118)
 ### US-5.4
 Link to [AT-5.4](https://github.com/SOEN-390-W2025/SOEN-390/issues/120)
 
-![EDITED_5_4_Screenshot_Description]()
+![5_4_In_Progress]()
 
 ### US-5.5
 Link to [AT-5.5](https://github.com/SOEN-390-W2025/SOEN-390/issues/122)
