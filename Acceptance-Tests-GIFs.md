@@ -121,35 +121,35 @@ Link to [AT-3.4](https://github.com/SOEN-390-W2025/SOEN-390/issues/104)
 ### US-5.1
 Link to [AT-5.1](https://github.com/SOEN-390-W2025/SOEN-390/issues/114)
 
-<img src="https://i.imgur.com/psJ9enl.gif"/>
+<img src="https://github.com/Niravanaa/testrepo/blob/main/gifs/5_1_View_Specific_Floor_Map.gif"/>
 
 ### US-5.2
 Link to [AT-5.2](https://github.com/SOEN-390-W2025/SOEN-390/issues/116)
 
-<img src="https://i.imgur.com/X5m87jK.gif"/>
+<img src="https://github.com/Niravanaa/testrepo/blob/main/gifs/5_2_Show_Directions_Same_Floor.gif"/>
 
 ### US-5.3
 Link to [AT-5.3](https://github.com/SOEN-390-W2025/SOEN-390/issues/118)
 
-<img src="https://i.imgur.com/23c7e6K.gif"/>
+<img src="https://github.com/Niravanaa/testrepo/blob/main/gifs/5_3_Show_Directions_Different_Floor.gif"/>
 
 ### US-5.4
-Link to [AT-5.4](https://github.com/SOEN-390-W2025/SOEN-390/issues/114)
+Link to [AT-5.4](https://github.com/SOEN-390-W2025/SOEN-390/issues/120)
 
 ![EDITED_5_4_Screenshot_Description]()
 
 ### US-5.5
 Link to [AT-5.5](https://github.com/SOEN-390-W2025/SOEN-390/issues/122)
 
-<img src="https://i.imgur.com/7N1LKbq.gif"/>
+<img src="https://github.com/Niravanaa/testrepo/blob/main/gifs/5_5_Wheelchair_Accessibility_Mode.gif"/>
 
 ### US-5.6
 Link to [AT-5.6](https://github.com/SOEN-390-W2025/SOEN-390/issues/124)
 
-<img src="https://i.imgur.com/Dpg2N1u.gif"/>
+<img src="https://github.com/Niravanaa/testrepo/blob/main/gifs/5_6_Wheelchair_Different_Floors.gif"/>
 
 ### US-5.7
 Link to [AT-5.7](https://github.com/SOEN-390-W2025/SOEN-390/issues/126)
 
-<img src="https://i.imgur.com/jPZQoJ7.gif"/>
+<img src="https://github.com/Niravanaa/testrepo/blob/main/gifs/5_6_Wheelchair_Different_Floors.gif"/>
 
