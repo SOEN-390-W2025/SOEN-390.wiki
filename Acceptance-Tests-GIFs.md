@@ -117,6 +117,27 @@ Link to [AT-3.4](https://github.com/SOEN-390-W2025/SOEN-390/issues/104)
 
 ![EDITED_3_4_Directions_Between_Campuses](https://github.com/user-attachments/assets/2c143dae-9c02-4782-a69d-b151e785eb69)
 
+## EPIC 4
+### US-4.1
+Link to [AT-4.1](https://github.com/SOEN-390-W2025/SOEN-390/issues/106)
+
+<img src="https://github.com/Niravanaa/testrepo/blob/main/gifs/4_1_View_Course_Calendar_Edited.gif"/>
+
+### US-4.2
+Link to [AT-4.2](https://github.com/SOEN-390-W2025/SOEN-390/issues/108)
+
+<img src="https://github.com/Niravanaa/testrepo/blob/main/gifs/4_2_Find_Next_Class_Location_EDITED.gif"/>
+
+### US-4.3
+Link to [AT-4.3](https://github.com/SOEN-390-W2025/SOEN-390/issues/110)
+
+<img src="https://github.com/Niravanaa/testrepo/blob/main/gifs/4_3_Find_Next_Class_Outdoor_EDITED.gif"/>
+
+### US-4.4
+Link to [AT-4.4](https://github.com/SOEN-390-W2025/SOEN-390/issues/112)
+
+<img src="https://github.com/Niravanaa/testrepo/blob/main/gifs/4_4_Find_Next_Class_Indoors_EDTED.gif"/>
+
 ## EPIC 5
 ### US-5.1
 Link to [AT-5.1](https://github.com/SOEN-390-W2025/SOEN-390/issues/114)
