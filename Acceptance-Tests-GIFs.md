@@ -174,3 +174,51 @@ Link to [AT-5.7](https://github.com/SOEN-390-W2025/SOEN-390/issues/126)
 
 <img src="https://github.com/Niravanaa/testrepo/blob/main/gifs/5_6_Wheelchair_Different_Floors.gif"/>
 
+## EPIC 6
+
+### US-6.1
+Link to [AT-6.1](https://github.com/SOEN-390-W2025/SOEN-390/issues/127)
+<img src="https://github.com/Niravanaa/testrepo/blob/main/gifs/6_1_View_POI.gif"/>
+### US-6.2
+Link to [AT-6.2](https://github.com/SOEN-390-W2025/SOEN-390/issues/129)
+<img src="https://github.com/Niravanaa/testrepo/blob/main/gifs/6_2_View_POI_Radius.gif"/>
+### US-6.3
+Link to [AT-6.3](https://github.com/SOEN-390-W2025/SOEN-390/issues/131)
+<img src="https://github.com/Niravanaa/testrepo/blob/main/gifs/6_3_View_POI_Directions.gif"/>
+
+## EPIC 7
+
+### US-7.1
+Link to [AT-7.1](https://github.com/SOEN-390-W2025/SOEN-390/issues/133)
+<img src="https://github.com/Niravanaa/testrepo/blob/main/gifs/7_1_Preferences_Page.gif"/>
+### US-7.2
+Link to [AT-7.2](https://github.com/SOEN-390-W2025/SOEN-390/issues/135)
+<img src="https://github.com/Niravanaa/testrepo/blob/main/gifs/7_2_Preferred_TransportMethod.gif"/>
+### US-7.4
+Link to [AT-7.4](https://github.com/SOEN-390-W2025/SOEN-390/issues/139)
+<img src="https://github.com/Niravanaa/testrepo/blob/main/gifs/7_4_Preferred_Measurement.gif"/>
+### US-7.5
+Link to [AT-7.5](https://github.com/SOEN-390-W2025/SOEN-390/issues/141)
+<img src="https://github.com/Niravanaa/testrepo/blob/main/gifs/7_5_Contact_Page.gif"/>
+### US-7.6
+Link to [AT-7.6](https://github.com/SOEN-390-W2025/SOEN-390/issues/143)
+<img src="https://github.com/Niravanaa/testrepo/blob/main/gifs/7_6_Guide_Page.gif"/>
+
+## EPIC 8
+
+### US-8.3
+Link to [AT-8.3](https://github.com/SOEN-390-W2025/SOEN-390/issues/147)
+<img src="https://github.com/Niravanaa/testrepo/blob/main/gifs/8_3_Color_Adjustment.gif"/>
+### US-8.18
+Link to [AT-8.18](https://github.com/SOEN-390-W2025/SOEN-390/issues/157)
+[Link to Video](https://drive.google.com/file/d/1NR9i4EEW4qqR6QnDhJHYbFN-FhH1o5VM/view?usp=sharing)
+## EPIC 9
+### US-9.1
+Link to [AT-9.1](https://github.com/SOEN-390-W2025/SOEN-390/issues/159)
+<img src="https://github.com/Niravanaa/testrepo/blob/main/gifs/9_1_View_Smart_Planner.gif"/>
+### US-9.2
+Link to [AT-9.2](https://github.com/SOEN-390-W2025/SOEN-390/issues/161)
+<img src="https://github.com/Niravanaa/testrepo/blob/main/gifs/9_2_Generate_Smart_Planner_Directions.gif"/>
+### US-9.3
+Link to [AT-9.3](https://github.com/SOEN-390-W2025/SOEN-390/issues/163)
+<img src="https://github.com/Niravanaa/testrepo/blob/main/gifs/9_3_View_Smart_Planner_Directions.gif"/>
