@@ -21,7 +21,7 @@ The following external libraries and resources were used in the creation of this
   * A module that provides native bindings for Location Services APIs on Android and iOS in one Dart package, enabling the app to obtain the user’s position in geodesic coordinates.
 
 - **Flutter_http:**  
-  A composable, multi-platform, Future-based API for HTTP requests.
+  * A composable, multi-platform, Future-based API for HTTP requests.
 
 - **dart_openai:**  
   * An open-source client package that facilitates the integration of OpenAI's AI models into Dart/Flutter applications. The ‘tools’ field (introduced after v4.1.3) is specifically used for function calling to create plans for the Smart Planner feature.
